@@ -1,0 +1,58 @@
+/* website/css/variables.css */
+:root {
+  /* Color System */
+  --primary-dark: #151819;
+  --secondary-dark: #232728;
+  --main-bg: #F7F4EE;
+  --alt-bg: #ECE7DE;
+  --primary-accent: #B99152;
+  --accent-hover: #9D7538;
+  --main-text: #202425;
+  --secondary-text: #66645F;
+  --white: #FFFFFF;
+  --whatsapp-green: #25D366;
+  --muted-forest: #42675A;
+  
+  /* Semi-transparent variations */
+  --primary-dark-80: rgba(21, 24, 25, 0.8);
+  --primary-dark-50: rgba(21, 24, 25, 0.5);
+  --primary-dark-10: rgba(21, 24, 25, 0.1);
+  --main-bg-90: rgba(247, 244, 238, 0.9);
+  --white-20: rgba(255, 255, 255, 0.2);
+  --white-10: rgba(255, 255, 255, 0.1);
+  --accent-20: rgba(185, 145, 82, 0.2);
+
+  /* Fonts */
+  --font-headings: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-gujarati: 'Noto Sans Gujarati', sans-serif;
+
+  /* Typography Scale */
+  --fs-hero-title: clamp(2.5rem, 5vw + 1rem, 4.5rem); /* 40px to 72px */
+  --fs-section-title: clamp(1.9rem, 4vw + 0.5rem, 3.2rem); /* 30px to 52px */
+  --fs-card-title: clamp(1.2rem, 2vw + 0.2rem, 1.5rem); /* 19px to 24px */
+  --fs-body: 1.0625rem; /* 17px */
+  --fs-small: 0.8125rem; /* 13px */
+  --fs-button: 0.9375rem; /* 15px */
+
+  /* Spacing */
+  --section-spacing-desktop: 120px;
+  --section-spacing-mobile: 70px;
+  --container-max-width: 1280px;
+
+  /* Shadows */
+  --shadow-premium: 0 20px 60px rgba(21, 24, 25, 0.08);
+  --shadow-card: 0 10px 30px rgba(21, 24, 25, 0.04);
+  --shadow-hover: 0 30px 60px rgba(21, 24, 25, 0.12);
+  --shadow-glass: 0 8px 32px 0 rgba(21, 24, 25, 0.03);
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
